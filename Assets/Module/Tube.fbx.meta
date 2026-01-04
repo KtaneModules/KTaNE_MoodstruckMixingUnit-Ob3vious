@@ -1,0 +1,138 @@
+fileFormatVersion: 2
+guid: 4a2f02b7c205b014882a13dd6996ebf2
+ModelImporter:
+  serializedVersion: 22
+  fileIDToRecycleName:
+    100000: BaseBottom
+    100002: BaseTop
+    100004: HandleTop
+    100006: HandleTube
+    100008: Highlight
+    100010: Liquid
+    100012: MajorMarker
+    100014: MinorMarker
+    100016: //RootNode
+    100018: Tube
+    100020: Valve
+    400000: BaseBottom
+    400002: BaseTop
+    400004: HandleTop
+    400006: HandleTube
+    400008: Highlight
+    400010: Liquid
+    400012: MajorMarker
+    400014: MinorMarker
+    400016: //RootNode
+    400018: Tube
+    400020: Valve
+    2100000: No Name
+    2300000: BaseBottom
+    2300002: BaseTop
+    2300004: HandleTop
+    2300006: HandleTube
+    2300008: Highlight
+    2300010: Liquid
+    2300012: MajorMarker
+    2300014: MinorMarker
+    2300016: Tube
+    2300018: Valve
+    3300000: BaseBottom
+    3300002: BaseTop
+    3300004: HandleTop
+    3300006: HandleTube
+    3300008: Highlight
+    3300010: Liquid
+    3300012: MajorMarker
+    3300014: MinorMarker
+    3300016: Tube
+    3300018: Valve
+    4300000: BaseBottom
+    4300002: BaseTop
+    4300004: HandleTop
+    4300006: HandleTube
+    4300008: Highlight
+    4300010: Liquid
+    4300012: MajorMarker
+    4300014: MinorMarker
+    4300016: Tube
+    4300018: Valve
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
